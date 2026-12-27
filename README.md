@@ -1,13 +1,15 @@
-# Full-Stack SaaS Platform 🚀
+<p align="center"><img src=".github/readme/banner.webp" width="100%" alt="SaaS Platform: Sign-in, billing, teams and admin, ready to build on"></p>
 
 A complete, production-ready SaaS boilerplate featuring Authentication, Stripe Billing, role-based Team Collaboration, Analytics, and an Admin dashboard.
 
 ## Tech Stack
+
 - **Frontend**: React, Vite, TailwindCSS, Router, Recharts, Axios
 - **Backend**: Python, FastAPI, SQLAlchemy, PostgreSQL, PassLib (bcrypt), Stripe
 - **Infrastructure**: Docker, Docker Compose
 
 ## Features Included
+
 1. **JWT Auth System**: Registration, secure hashed passwords, login, protected routes.
 2. **Dashboard**: Metrics overview and charting using custom UI cards.
 3. **Stripe Billing**: Check-out flows, webhook processing for upgrades/downgrades, auto-syncing DB state.
@@ -15,7 +17,8 @@ A complete, production-ready SaaS boilerplate featuring Authentication, Stripe B
 5. **Admin Console**: Elevate privileges to see all users across the platform, suspend/reactivate accounts.
 6. **Analytics**: Broad graphical aggregations on system revenue & usage.
 
-## Setup Instructions
+<details>
+<summary><b>Setup Instructions</b></summary>
 
 Ensure you have Docker and Docker Compose installed.
 
@@ -50,10 +53,22 @@ docker compose up --build
   UPDATE users SET is_admin = true WHERE email = 'YOUR_EMAIL';
   ```
 
-## ☁️ Deployment
+</details>
+
+<details>
+<summary><b>Deployment</b></summary>
+
 Step-by-step guides (Docker, Railway, VPS, Windows) are in [`docs/deployment/`](docs/deployment). Start with [`QUICK_START.md`](docs/deployment/QUICK_START.md) or [`DEPLOYMENT_GUIDE.md`](docs/deployment/DEPLOYMENT_GUIDE.md).
 
 > 🔐 Before deploying, set your own `SECRET_KEY` and Stripe keys as environment variables. Never use the defaults in production.
 
-## 👤 Author
-**Lohith K** · [GitHub](https://github.com/Amulpappu) · [LinkedIn](https://www.linkedin.com/in/lohith-k-b1331a3a8/)
+</details>
+
+---
+
+<p align="center">
+  <a href="https://github.com/Amulpappu"><img src=".github/readme/more.webp" width="290" alt="More projects by Lohith"></a>
+  <a href="https://lohith-portfolio-ten.vercel.app"><img src=".github/readme/portfolio.webp" width="290" alt="See my portfolio"></a>
+</p>
+
+<p align="center">Built by <b>Lohith K</b>, B.E. CSE (Cyber Security) student at Rathinam Technical Campus. <a href="https://www.linkedin.com/in/lohith-k-b1331a3a8">LinkedIn</a></p>
