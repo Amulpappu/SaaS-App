@@ -2,13 +2,15 @@
 
 A complete, production-ready SaaS boilerplate featuring Authentication, Stripe Billing, role-based Team Collaboration, Analytics, and an Admin dashboard.
 
-## Tech Stack
+<p align="center"><picture><source media="(max-width: 600px)" srcset=".github/readme/short-phone.webp"><img src=".github/readme/short.webp" width="100%" alt="Every new web product needs the same login, billing and team pages first. Sign-up and login with hashed passwords. Stripe billing with plan upgrades and downgrades. Teams with Owner, Admin and Member roles."></picture></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-1-phone.webp"><img src=".github/readme/title-1.webp" width="100%" alt="Tech Stack"></picture></h3>
 
 - **Frontend**: React, Vite, TailwindCSS, Router, Recharts, Axios
 - **Backend**: Python, FastAPI, SQLAlchemy, PostgreSQL, PassLib (bcrypt), Stripe
 - **Infrastructure**: Docker, Docker Compose
 
-## Features Included
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-2-phone.webp"><img src=".github/readme/title-2.webp" width="100%" alt="Features Included"></picture></h3>
 
 1. **JWT Auth System**: Registration, secure hashed passwords, login, protected routes.
 2. **Dashboard**: Metrics overview and charting using custom UI cards.
@@ -16,6 +18,8 @@ A complete, production-ready SaaS boilerplate featuring Authentication, Stripe B
 4. **Team System**: RBAC controls (Owner, Admin, Member), team invitations, list rendering.
 5. **Admin Console**: Elevate privileges to see all users across the platform, suspend/reactivate accounts.
 6. **Analytics**: Broad graphical aggregations on system revenue & usage.
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-3-phone.webp"><img src=".github/readme/title-3.webp" width="100%" alt="For developers"></picture></h3>
 
 <details>
 <summary><b>Setup Instructions</b></summary>
